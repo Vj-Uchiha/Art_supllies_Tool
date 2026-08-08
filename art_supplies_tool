@@ -1,0 +1,62 @@
+# Step 1: Greeting Function
+
+def greet_customer():
+    print("Welcome to the Art Supplies Store!")
+    print("Thank you for shopping with us!")
+
+
+# Step 2: Call the function
+greet_customer()
+
+
+# Step 3: Get billing information
+price = float(input("Enter the price of one item: "))
+items = int(input("Enter the number of items bought: "))
+
+
+# Step 4: Calculate Total
+
+def calculate_total(price, items):
+    total = price * items
+    return total
+
+
+# Step 5: Call the total function
+total = calculate_total(price, items)
+total = round(total, 2)
+
+
+# Step 6: Calculate Change
+
+paid = float(input("Enter the amount paid: "))
+
+def calculate_change(paid, total):
+    change = paid - total
+    return change
+
+
+change = calculate_change(paid, total)
+
+
+# Step 7: Thank You Message
+
+def thank_you_message(items):
+    if items > 5:
+        return "Thank you for your big order!"
+    else:
+        return "Thank you for shopping with us!"
+
+
+message = thank_you_message(items)
+
+
+# Step 8: Print the final bill
+
+print("\n===== ART SUPPLIES BILL =====")
+print("Price per item:", price)
+print("Items bought:", items)
+print("Total cost:", total)
+print("Amount paid:", paid)
+print("Change due:", round(change, 2))
+print(message)
+print("=============================")
